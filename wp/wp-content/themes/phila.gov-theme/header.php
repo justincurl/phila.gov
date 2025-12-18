@@ -59,6 +59,7 @@
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MC6CR2" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->
   <?php endif; ?>
+  <?php get_template_part('partials/global/emergency-alert'); ?>
   <div data-swiftype-index="false">
   <a href="#page" aria-hidden="false" class="skip-to-content">Skip to main content</a>
   <header class="global-nav no-js pbn-mu mbn-mu">
